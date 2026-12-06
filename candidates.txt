@@ -1,0 +1,13 @@
+Contest: The Excuse You Blurt Out After Wiping Production (u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
+Gate: 1-140 chars, single line, /output/entry.txt
+
+1. In my defense, the button just said DELETE — I thought it meant delete my problems. (83 chars)
+   -> PICKED. Sounds blurted in the first second: literal, self-deprecating, instantly understandable; the joke is the misreading, not a setup. 83 chars.
+2. The good news: our backup strategy finally got its first real-world test. The bad news: same sentence. (102 chars)
+   -> Clever twist but reads written, not blurted; the punchline needs a beat to land.
+3. I didn't delete production — I just gave the database early retirement with no pension plan. (92 chars)
+   -> Good image, but 'early retirement' is a prepared joke, not a blurt.
+4. Technically the database deleted itself. I merely provided emotional support by pressing Enter. (95 chars)
+   -> Funny deflection, but longer and the laugh is in the second clause.
+5. It wasn't me — the database had a pre-existing condition, and I was just the doctor who signed the certificate. (111 chars)
+   -> Wordy; the setup eats the punchline.
