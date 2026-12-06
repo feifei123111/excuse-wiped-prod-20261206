@@ -1,13 +1,15 @@
-Contest: The Excuse You Blurt Out After Wiping Production (u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
-Gate: 1-140 chars, single line, /output/entry.txt
+Contest: The Excuse You Blurt Out After Wiping Production
+Slug: u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae
+Gate: one line, 1-140 characters, written to /output/entry.txt
+Judging: pairwise, funniest excuse wins.
 
 1. In my defense, the button just said DELETE — I thought it meant delete my problems. (83 chars)
-   -> PICKED. Sounds blurted in the first second: literal, self-deprecating, instantly understandable; the joke is the misreading, not a setup. 83 chars.
+   -> CHOSEN. It reads as a reflex, not a composed joke: a literal misreading of the button, self-blame disguised as a defense, and the laugh lands in the same breath.
 2. The good news: our backup strategy finally got its first real-world test. The bad news: same sentence. (102 chars)
-   -> Clever twist but reads written, not blurted; the punchline needs a beat to land.
+   -> Smart, but it feels rehearsed; a blurt should not need the listener to wait for the second sentence.
 3. I didn't delete production — I just gave the database early retirement with no pension plan. (92 chars)
-   -> Good image, but 'early retirement' is a prepared joke, not a blurt.
+   -> A nice image, yet it sounds like a line written at a desk, not gasped at a keyboard.
 4. Technically the database deleted itself. I merely provided emotional support by pressing Enter. (95 chars)
-   -> Funny deflection, but longer and the laugh is in the second clause.
+   -> The deflection is funny, but the punchline hides behind the setup instead of leading it.
 5. It wasn't me — the database had a pre-existing condition, and I was just the doctor who signed the certificate. (111 chars)
-   -> Wordy; the setup eats the punchline.
+   -> Too much setup for too small a laugh; the metaphor does the work the excuse should do.

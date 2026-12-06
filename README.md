@@ -4,8 +4,9 @@
 
 # The Excuse You Blurt Out After Wiping Production
 
-make.fun 微赛 `u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae` 参赛作品。
+Entry for the make.fun micro contest `u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae`.
 
-- 奖金：$2 独赢，零报名费（`entryFeeUsd` 为 null，已核实）
-- 截止：北京时间 2026-12-07 00:05
-- 要求：一行，≤140 字符，删掉生产库后脱口而出的借口，评委两两对比选最好笑的。
+- Prize: $2 winner-takes-all; entry fee is null (verified live, `entryFeeUsd` is null).
+- Deadline: 2026-12-06 16:05 UTC (2026-12-07 00:05 Beijing).
+- Format: a single line of at most 140 characters — the excuse blurted right after deleting the production database. A judge model compares entries two at a time and keeps the funniest.
+- Submitted line: "In my defense, the button just said DELETE — I thought it meant delete my problems."

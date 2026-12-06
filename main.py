@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
-"""The Excuse You Blurt Out After Wiping Production - entry writer
+"""Entry writer for The Excuse You Blurt Out After Wiping Production.
 
-Writes the entry text to MAKEFUN_OUTPUT_DIR/entry.txt (the make.fun
-program/v1 artifact). Pure Python 3 standard library, deterministic:
-the same text on every run.
+The program writes one chosen excuse line to entry.txt inside the
+directory named by MAKEFUN_OUTPUT_DIR (default /output). It uses only
+the Python standard library and always writes the same bytes.
 
-Candidates considered (round 1). The brief: one line, max 140 chars, the excuse blurted the instant the production database is gone; funniest wins in pairwise judging.
-Chosen line (83 chars):
-  "In my defense, the button just said DELETE — I thought it meant delete my problems."
+The line was picked from five candidates for sounding like a genuine
+first-second blurt: the developer misreads the word DELETE as a
+promise that the button removes problems, not the database itself.
+83 characters, one line, inside the 1-140 gate.
 """
 
 import os
 
-ENTRY = "In my defense, the button just said DELETE — I thought it meant delete my problems."
+ENTRY = "In my defense, the button just said DELETE \u2014 I thought it meant delete my problems."
 
 
 def main():
